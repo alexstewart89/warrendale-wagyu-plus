@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Shopify Plus for Warrendale Wagyu: what it costs, one store or two for consumer and trade, what the trade side gets, and a model to test the return with your own trade account numbers.">
+<title>Shopify Plus x Warrendale Wagyu: one store for consumer and trade</title>
+<style>
+  :root {
+    --black: #111111;
+    --black-soft: #1a1a1a;
+    --red: #c31a2f;
+    --red-dark: #921323;
+    --ink: #222222;
+    --grey: #5f5f64;
+    --line: #e2e0dc;
+    --bg: #f6f5f2;
+    --card: #ffffff;
+    --good: #1a7f37;
+    --tint: #faf0f1;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { font-family: "Helvetica Neue", Arial, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.5; font-size: 14.5px; }
+  .page { max-width: 880px; margin: 0 auto; padding: 0 28px 48px; }
+
+  header { background: var(--black); color: #fff; padding: 36px 28px 30px; border-bottom: 6px solid var(--red); }
+  .header-inner { max-width: 880px; margin: 0 auto; }
+  .eyebrow { color: #e58a96; font-size: 11.5px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 10px; }
+  header h1 { font-size: 28px; font-weight: 800; line-height: 1.18; }
+  header p.sub { margin-top: 10px; color: #d2d0cc; font-size: 14px; max-width: 710px; }
+  .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 24px; }
+  .kpi { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.16); border-radius: 10px; padding: 14px 16px; }
+  .kpi .label { font-size: 11px; color: #b9b6b0; text-transform: uppercase; letter-spacing: 0.08em; font-weight: 600; }
+  .kpi .value { font-size: 20px; font-weight: 800; margin-top: 4px; color: #fff; white-space: nowrap; }
+  .kpi .value.accent { color: #f0a3ad; }
+  .kpi .note { font-size: 11.5px; color: #a9a6a0; margin-top: 4px; }
+
+  h2 { font-size: 19px; font-weight: 800; margin: 40px 0 6px; color: var(--black); }
+  h2 .rule { display: block; width: 44px; height: 4px; background: var(--red); margin-top: 8px; border-radius: 2px; }
+  h3 { font-size: 14.5px; font-weight: 800; margin: 22px 0 8px; color: var(--black); }
+  .section-intro { color: var(--grey); font-size: 13.5px; margin: 10px 0 18px; max-width: 750px; }
+
+  table.pricing { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+  table.pricing th, table.pricing td { text-align: left; padding: 11px 13px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.pricing th { background: var(--black); color: #fff; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; border-bottom: none; font-weight: 700; }
+  table.pricing tr:last-child td { border-bottom: none; }
+  td.item { font-weight: 700; width: 24%; }
+  td.price { font-weight: 800; white-space: nowrap; width: 21%; color: var(--black); }
+  td.price small { display: block; font-weight: 500; color: var(--grey); font-size: 11.5px; white-space: normal; margin-top: 2px; }
+  td.note { color: #3c3c40; font-size: 13px; }
+  .included { color: var(--good); font-weight: 800; }
+
+  table.tiers th, table.tiers td { text-align: right; white-space: nowrap; font-size: 13px; padding: 10px 10px; }
+  table.tiers th { white-space: normal; font-size: 10.5px; line-height: 1.25; }
+  table.tiers th:first-child, table.tiers td:first-child { text-align: left; }
+  table.tiers td.strong { font-weight: 800; color: var(--black); }
+  table.tiers td.muted { color: var(--grey); }
+  table.tiers .basis { display: block; width: max-content; margin: 3px 0 0 auto; font-size: 9.5px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; padding: 1px 5px; border-radius: 4px; }
+  table.tiers .basis.floor { background: #ececec; color: #444; }
+  table.tiers .basis.vpf { background: #f6dfe2; color: var(--red-dark); }
+
+  table.compare td { font-size: 13px; }
+  table.compare td.item { width: 19%; }
+  table.compare td.one { width: 40.5%; }
+  table.compare td.two { width: 40.5%; color: #3c3c40; }
+  table.compare th.one { background: var(--red); }
+  table.compare td.one strong { color: var(--good); }
+  table.compare td.two strong { color: var(--red-dark); }
+
+  .callout { margin-top: 14px; background: var(--tint); border: 1px solid var(--red); border-left: 6px solid var(--red); border-radius: 8px; padding: 14px 16px; font-size: 13.5px; }
+  .callout strong { color: var(--red-dark); }
+  .callout.plain { background: #efeeeb; border-color: var(--black); }
+  .callout.plain strong { color: var(--black); }
+  .fineprint { margin-top: 12px; color: var(--grey); font-size: 11.5px; }
+
+  .model { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 16px; margin-top: 18px; }
+  .inputs, .results { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; }
+  .inputs h3, .results h3 { margin-top: 0; }
+  .field { margin-bottom: 12px; }
+  .field label { display: flex; justify-content: space-between; gap: 10px; font-size: 12.5px; font-weight: 600; }
+  .field label output { font-weight: 800; color: var(--red-dark); white-space: nowrap; }
+  .field input[type=range] { width: 100%; margin-top: 6px; accent-color: var(--red); }
+  .field small { display: block; color: var(--grey); font-size: 11px; margin-top: 2px; }
+  .group-title { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--grey); font-weight: 700; margin: 14px 0 8px; }
+  .results .row { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 13.5px; gap: 10px; }
+  .results .row span:last-child { font-weight: 800; white-space: nowrap; }
+  .results .row.pos span:last-child { color: var(--good); }
+  .results .row.neg span:last-child { color: var(--red-dark); }
+  .results .net { margin-top: 10px; background: var(--black); color: #fff; border-radius: 8px; padding: 14px 16px; }
+  .results .net .l { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: #b9b6b0; font-weight: 700; }
+  .results .net .v { font-size: 26px; font-weight: 800; margin-top: 2px; }
+  .results .net .s { font-size: 12px; color: #d2d0cc; margin-top: 4px; }
+  .results .cover { margin-top: 10px; background: var(--tint); border: 1px solid var(--red); border-radius: 8px; padding: 12px 14px; font-size: 13px; }
+  .results .cover strong { color: var(--red-dark); font-size: 15px; }
+  .results .formula { margin-top: 10px; font-size: 11px; color: var(--grey); }
+
+  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 18px; }
+  .cards .card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; break-inside: avoid; }
+  .card h3 { font-size: 14.5px; margin: 0 0 6px; }
+  .card h3 span.num { color: var(--red); margin-right: 6px; font-weight: 800; }
+  .card p { font-size: 13px; color: #3c3c40; }
+  .card p.pain { font-size: 12px; color: var(--red-dark); font-weight: 700; margin-bottom: 6px; }
+  .card p.tag { margin-top: 8px; font-size: 11.5px; color: var(--grey); }
+  .card p.tag strong { color: var(--black); }
+
+  ul.sources { margin: 12px 0 0 18px; font-size: 12px; color: var(--grey); }
+  ul.sources li { margin-bottom: 4px; }
+  a { color: var(--red-dark); }
+
+  footer { margin-top: 44px; padding-top: 16px; border-top: 2px solid var(--line); font-size: 12.5px; color: var(--grey); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+  footer strong { color: var(--ink); }
+  .print-btn { position: fixed; right: 22px; bottom: 22px; background: var(--red); color: #fff; border: none; font-weight: 800; font-size: 13.5px; padding: 12px 20px; border-radius: 999px; cursor: pointer; box-shadow: 0 4px 14px rgba(0,0,0,0.25); font-family: inherit; }
+  .print-btn:hover { background: var(--red-dark); }
+
+  @media (max-width: 720px) { .cards, .model { grid-template-columns: 1fr; } .kpis { grid-template-columns: 1fr 1fr; } td.item, td.price { width: auto; } .tablewrap { overflow-x: auto; } }
+  @page { size: A4; margin: 14mm 12mm; }
+  @media print {
+    body { background: #fff; font-size: 12px; }
+    .print-btn { display: none; }
+    header { padding: 24px 0 20px; }
+    .page { padding: 0; max-width: none; }
+    .header-inner { max-width: none; padding: 0 4px; }
+    .kpi .value { font-size: 17px; }
+    h2 { margin-top: 24px; }
+    table.pricing th, table.pricing td { padding: 8px 9px; }
+    .card p, td.note, table.compare td { font-size: 11.5px; }
+    input[type=range] { display: none; }
+    a { color: inherit; text-decoration: none; }
+    .page-break { break-before: page; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="eyebrow">Prepared for Warrendale Wagyu · December 2026 · Confidential</div>
+    <h1>Shopify Plus for Warrendale Wagyu: one store for consumers and trade</h1>
+    <p class="sub">What Shopify Plus costs, an honest comparison of running consumer and trade in one Shopify store versus two, what the trade side gets, and a model you can use with your own trade account numbers to see whether the return justifies the cost.</p>
+    <div class="kpis">
+      <div class="kpi"><div class="label">Shopify Plus</div><div class="value">£1,800 / mo</div><div class="note">3-year term, billed monthly. Covers consumer and trade.</div></div>
+      <div class="kpi"><div class="label">Shopify B2B</div><div class="value accent">Included</div><div class="note">Unlimited catalogues, prices and product lists per trade account</div></div>
+      <div class="kpi"><div class="label">Catalogue, stock, Phoenix</div><div class="value">One of each</div><div class="note">Consumer and trade orders draw from the same stock</div></div>
+      <div class="kpi"><div class="label">UK card rate</div><div class="value">1.3% + 25p</div><div class="note">Down from 1.7% + 25p on the Grow plan</div></div>
+    </div>
+  </div>
+</header>
+
+<div class="page">
+
+  <h2>1. What Shopify Plus costs<span class="rule"></span></h2>
+  <p class="section-intro">Shopify Plus has one platform fee, assessed monthly. You pay £1,800 a month, or a percentage of that month's sales through Shopify if that is higher: 0.35% of consumer sales and 0.18% of trade orders placed through Shopify B2B. For Warrendale the minimum applies until the store is handling roughly £12M a year of trade orders. There are no setup, hosting or upgrade fees, and Shopify B2B is part of the plan.</p>
+
+  <div class="tablewrap">
+  <table class="pricing tiers">
+    <thead><tr><th>Example year</th><th>Consumer sales</th><th>Trade orders through Shopify</th><th>0.35% of consumer</th><th>0.18% of trade</th><th>Platform fee per year</th><th>% of sales</th></tr></thead>
+    <tbody>
+      <tr><td class="strong">Trade portal in its first year</td><td>£400,000</td><td>£1,000,000</td><td class="muted">£1,400</td><td class="muted">£1,800</td><td class="strong">£21,600 <span class="basis floor">minimum applies</span></td><td class="muted">1.54%</td></tr>
+      <tr><td class="strong">Most trade accounts self-serving</td><td>£400,000</td><td>£5,000,000</td><td class="muted">£1,400</td><td class="muted">£9,000</td><td class="strong">£21,600 <span class="basis floor">minimum applies</span></td><td class="muted">0.40%</td></tr>
+      <tr><td class="strong">Consumer and trade both grown</td><td>£1,000,000</td><td>£10,000,000</td><td class="muted">£3,500</td><td class="muted">£18,000</td><td class="strong">£21,600 <span class="basis floor">minimum applies</span></td><td class="muted">0.20%</td></tr>
+      <tr><td class="strong">Beyond the minimum</td><td>£1,000,000</td><td>£15,000,000</td><td class="muted">£3,500</td><td class="muted">£27,000</td><td class="strong">£30,500 <span class="basis vpf">variable applies</span></td><td class="muted">0.19%</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <div class="callout plain">
+    <strong>What counts.</strong> Only orders placed through Shopify count: consumer orders on the website and trade orders placed through the portal. Supermarket contracts, national chains you manage directly and export pallets stay outside Shopify and outside the fee. The consumer sales figures above are placeholders; section 5 lets you set your own.
+  </div>
+  <p class="fineprint">Published UK Shopify Plus pricing, shopify.com/uk/pricing, December 2026, 3-year term, billed monthly, ex VAT. Variable rates are confirmed in the Plus agreement and are assessed month by month, so a very uneven year can cost slightly more than the annual figures shown. On a 3-year term we will request Plus subscription credits for January and February, subject to Shopify approval, so that the subscription starts when the trade portal does.</p>
+
+  <h2>2. Shopify Payments: standard Plus card rates<span class="rule"></span></h2>
+  <p class="section-intro">Card processing built into Shopify, for consumer checkout and for trade customers who pay by card. No monthly fees, no minimums and no contract.</p>
+
+  <table class="pricing">
+    <thead><tr><th>Component</th><th>Rate</th><th>What it covers</th></tr></thead>
+    <tbody>
+      <tr><td class="item">UK cards, online</td><td class="price">1.3% + 25p<small>per transaction</small></td><td class="note">UK-issued Visa and Mastercard, debit or credit. The Grow plan rate is 1.7% + 25p, so every consumer card order costs 0.4 points less on Plus.</td></tr>
+      <tr><td class="item">International and Amex cards</td><td class="price">2.3% + 25p<small>per transaction</small></td><td class="note">American Express and cards issued outside the UK.</td></tr>
+      <tr><td class="item">Shop Pay, Apple Pay, Google Pay</td><td class="price"><span class="included">Included</span></td><td class="note">Charged at the card rate above. Shop Pay lets returning shoppers pay in one tap.</td></tr>
+      <tr><td class="item">Trade customers paying by card</td><td class="price">Same rates</td><td class="note">Trade buyers can pay at checkout or keep a card saved on their account, at the rates above.</td></tr>
+      <tr><td class="item">Trade customers on payment terms</td><td class="price"><span class="included">No fee</span></td><td class="note">Orders placed on 7, 15 or 30 day terms and settled by bank transfer carry no Shopify processing fee. Due dates and payment reminders are tracked against each order.</td></tr>
+      <tr><td class="item">Third-party gateway fee</td><td class="price">0%<small>0.2% if another card provider is primary</small></td><td class="note">Does not apply when Shopify Payments is the primary card provider. On Grow the equivalent fee is 1%.</td></tr>
+    </tbody>
+  </table>
+  <p class="fineprint">Standard UK Shopify Payments rates on Shopify Plus, shopify.com/uk/pricing, December 2026. All figures ex VAT.</p>
+
+  <h2 class="page-break">3. One store or two<span class="rule"></span></h2>
+  <p class="section-intro">The trade side needs prices and product lists set per account, which is only available on Shopify Plus (Grow and Advanced are limited to three catalogues shared across all trade customers). So Plus is needed either way. The real decision is whether consumer and trade live in one Shopify store or in two. This is the comparison as we see it.</p>
+
+  <div class="tablewrap">
+  <table class="pricing compare">
+    <thead><tr><th>Area</th><th class="one">One store on Plus: consumer and trade together</th><th>Two stores: consumer on Grow, trade on its own store</th></tr></thead>
+    <tbody>
+      <tr><td class="item">Shopify cost</td><td class="one">Plus at £1,800 a month covers both. The Grow subscription stops.</td><td class="two">Plus at £1,800 a month for trade, plus Grow for consumer, plus a second set of app subscriptions and a second theme licence.</td></tr>
+      <tr><td class="item">Products</td><td class="one"><strong>One catalogue.</strong> Add or change a cut once and it is right for consumers and for every trade price list.</td><td class="two">Every product, image, description and change is made <strong>twice</strong>.</td></tr>
+      <tr><td class="item">Stock</td><td class="one"><strong>One stock figure</strong> per product. A trade order and a consumer order cannot both buy the last of the same cut.</td><td class="two">Each store holds its own stock figure. Keeping them in step depends on the integration, and with cut-to-order meat any lag means <strong>overselling</strong>.</td></tr>
+      <tr><td class="item">Phoenix</td><td class="one">One connection to build, test and maintain. The work already done for the consumer site carries over.</td><td class="two"><strong>Two connections</strong>, each to be built, tested and kept working.</td></tr>
+      <tr><td class="item">Trade buyer experience</td><td class="one">A trade customer logs in and sees only their products, their prices and their terms. Nothing changes for a consumer.</td><td class="two">The same, on a separate site.</td></tr>
+      <tr><td class="item">Content and look</td><td class="one">One theme and brand. Banners, navigation, messaging and product information can be set differently for logged-in trade buyers. Dedicated trade pages sit in the main menu.</td><td class="two">A completely separate design, menu and domain for trade.</td></tr>
+      <tr><td class="item">Winning new trade customers</td><td class="one">Trade pages sit on the main website, which already has the search ranking and the traffic. Repeat consumer buyers who look like businesses can be spotted and invited to open a trade account.</td><td class="two">A new site starts with <strong>no search ranking</strong>, and the consumer and trade customer records never meet.</td></tr>
+      <tr><td class="item">Day to day</td><td class="one">One admin, one set of orders, one set of reports, one Klaviyo connection, with consumer and trade shown separately.</td><td class="two">Two admins, two logins, two sets of reports to combine by hand.</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>Where a separate trade store is genuinely stronger</h3>
+  <p class="section-intro" style="margin-top:4px;">Three things, so they can be weighed properly:</p>
+  <div class="cards">
+    <div class="card">
+      <h3>A site that looks nothing like the consumer shop</h3>
+      <p>A separate store can have its own design from top to bottom. In one store the brand and theme are shared, and trade buyers get their own pages, their own content after login and their own ordering screens. For existing accounts, the route is a login link, not the consumer homepage.</p>
+    </div>
+    <div class="card">
+      <h3>No prices shown to the public anywhere</h3>
+      <p>A trade-only store can hide all prices until login. In one store, consumer prices are public (that is the consumer shop), while trade pages show the range without prices and trade prices appear only after login.</p>
+    </div>
+    <div class="card">
+      <h3>Stock ring-fenced for trade</h3>
+      <p>Shopify does not split one stock figure between consumer and trade. If trade needs protected stock, the clean way in one store is trade pack sizes as their own products with their own stock from Phoenix, and catalogues that control which cuts and what quantities each account can order.</p>
+    </div>
+  </div>
+  <div class="callout">
+    <strong>Plus keeps both doors open.</strong> A Plus agreement includes up to nine additional stores at no extra subscription. If, after trading in one store, the trade side still wants its own storefront, it can be added under the same agreement. Starting with two stores and merging later is much harder than starting with one and splitting if needed.
+  </div>
+
+  <h2>4. What the trade side gets<span class="rule"></span></h2>
+  <p class="section-intro">The requirements as we understand them from our conversation: self-service ordering for restaurants, bars, butchers and caterers, with each account seeing its own range and prices, on terms where agreed. We would welcome the trade team's corrections to this list.</p>
+
+  <div class="cards">
+    <div class="card">
+      <h3><span class="num">01</span>Each account sees its own range and its own prices</h3>
+      <p class="pain">Today: trade orders arrive by email and phone, and the existing portal has no active customers.</p>
+      <p>Every trade account gets a catalogue: which cuts they can buy, at what price, in what pack sizes. A restaurant group can have one company account with several sites, each with its own delivery address and buyers. There is no limit on the number of catalogues.</p>
+      <p class="tag"><strong>Plus only.</strong> Other plans allow three catalogues in total and no per-account pricing.</p>
+    </div>
+    <div class="card">
+      <h3><span class="num">02</span>Ordering the way a chef expects</h3>
+      <p class="pain">Today: a chef who wants to reorder has to call or email and wait for confirmation.</p>
+      <p>Log in, see the list, type quantities, check out. Previous orders can be repeated in a couple of clicks, at any hour. Minimum quantities, case multiples and price breaks for volume are set per product and apply automatically.</p>
+      <p class="tag"><strong>Included</strong> in Shopify B2B. The quick order list may need a small addition to the Prestige theme.</p>
+    </div>
+    <div class="card">
+      <h3><span class="num">03</span>Terms, purchase orders and invoices handled</h3>
+      <p class="pain">Today: payment terms and what is owed are tracked outside the ordering process.</p>
+      <p>Each account carries its agreed terms. A buyer on 30 days checks out without paying, adds a purchase order number, and the due date is tracked on the order with reminders sent automatically. Accounts without terms pay by card. Deposits and part payments are available for larger orders.</p>
+      <p class="tag"><strong>Included.</strong> Deposits and part payments are Plus only.</p>
+    </div>
+    <div class="card">
+      <h3><span class="num">04</span>The trade team keeps control</h3>
+      <p class="pain">The concern: self-service means losing the relationship and the oversight.</p>
+      <p>Accounts are created and approved by your team, not opened by anyone who asks. Your team can still place an order on a customer's behalf when they phone, and it lands in the same system at that customer's prices. Catalogues also decide which cuts each account can order and in what quantity, which matters when supply is the limit.</p>
+      <p class="tag"><strong>Keeps</strong> the directly managed accounts exactly as they are.</p>
+    </div>
+    <div class="card">
+      <h3><span class="num">05</span>Trade content that is not consumer content</h3>
+      <p class="pain">The concern: trade buyers should not have to wade through consumer recipes and gift boxes.</p>
+      <p>On Plus, the theme can show different content depending on whether the visitor is a logged-in trade buyer or a consumer: different banners, menu, messaging and product information. Trade pages, the application form and chef and restaurant endorsements sit under a Trade link in the main menu, with no choose-your-door page in front of the shop.</p>
+      <p class="tag"><strong>Plus only:</strong> theme content set by customer type.</p>
+    </div>
+    <div class="card">
+      <h3><span class="num">06</span>Separate emails for trade</h3>
+      <p class="pain">The concern: trade customers need their own communications, not consumer promotions.</p>
+      <p>Trade customers are identified as companies in Shopify, so Klaviyo can keep them in their own segments with their own flows: order confirmations with company details, reorder prompts, new season availability. Consumers never see them, and trade buyers never get the gift box emails.</p>
+      <p class="tag"><strong>One Klaviyo account,</strong> two audiences kept apart.</p>
+    </div>
+  </div>
+
+  <h2 class="page-break">5. Does the return justify the cost? Put your own numbers in<span class="rule"></span></h2>
+  <p class="section-intro">The starting values are placeholders, not Warrendale figures. Replace them with the trade team's own numbers: how many existing accounts would move to self-service, how many new accounts the website could reasonably win, and what an account spends. The result updates live and prints with whatever you set.</p>
+
+  <div class="model">
+    <div class="inputs">
+      <h3>Inputs</h3>
+      <div class="group-title">Trade accounts</div>
+      <div class="field"><label>Existing trade accounts moved to self-service <output id="o_ex">25</output></label><input type="range" id="i_ex" min="0" max="200" step="1" value="25"><small>No new revenue assumed from these, only time saved.</small></div>
+      <div class="field"><label>New trade accounts won through the website in a year <output id="o_nw">10</output></label><input type="range" id="i_nw" min="0" max="100" step="1" value="10"><small>Restaurants, bars, butchers and caterers who find you online or start as consumer buyers.</small></div>
+      <div class="field"><label>Average spend per trade account per month <output id="o_sp">£2,000</output></label><input type="range" id="i_sp" min="250" max="15000" step="250" value="2000"></div>
+      <div class="field"><label>Gross margin on trade sales <output id="o_gm">20%</output></label><input type="range" id="i_gm" min="5" max="50" step="1" value="20"><small>Used only for new accounts.</small></div>
+      <div class="group-title">Time spent on manual orders today</div>
+      <div class="field"><label>Orders per account per month <output id="o_or">4</output></label><input type="range" id="i_or" min="1" max="20" step="1" value="4"></div>
+      <div class="field"><label>Minutes handling each order by email or phone <output id="o_mi">10</output></label><input type="range" id="i_mi" min="0" max="30" step="1" value="10"><small>Taking the order, keying it, confirming price and availability, chasing payment.</small></div>
+      <div class="field"><label>Staff cost per hour <output id="o_hr">£20</output></label><input type="range" id="i_hr" min="12" max="40" step="1" value="20"></div>
+      <div class="group-title">Consumer website</div>
+      <div class="field"><label>Annual consumer sales <output id="o_dc">£400,000</output></label><input type="range" id="i_dc" min="100000" max="3000000" step="50000" value="400000"><small>Only affects the platform fee calculation.</small></div>
+    </div>
+    <div class="results">
+      <h3>Per year</h3>
+      <div class="row"><span>Trade orders through Shopify</span><span id="r_trade">£840,000</span></div>
+      <div class="row pos"><span>Gross profit from new trade accounts</span><span id="r_gp">+£48,000</span></div>
+      <div class="row pos"><span>Staff time back (<span id="r_hours">280</span> hours)</span><span id="r_admin">+£5,600</span></div>
+      <div class="row neg"><span>Shopify Plus platform fee</span><span id="r_plus">−£21,600</span></div>
+      <div class="net"><div class="l">Net position per year after the Plus fee</div><div class="v" id="r_net">+£32,000</div><div class="s" id="r_nets">Plus fee is 1.74% of sales through Shopify on these inputs</div></div>
+      <div class="cover">New trade accounts needed to cover the Plus fee at this spend and margin: <strong id="r_cover">4</strong></div>
+      <div class="formula">Trade orders = (existing + new accounts) × monthly spend × 12. Gross profit = new accounts × monthly spend × 12 × margin, assuming a full year of trading per new account. Time back = accounts × orders × 12 × minutes ÷ 60 × hourly cost. Plus fee = the higher of £1,800 a month or 0.35% of consumer sales plus 0.18% of trade orders. Card fees, apps and build time are not included. Illustrative only.</div>
+    </div>
+  </div>
+
+  <h2>6. What else Plus adds<span class="rule"></span></h2>
+  <p class="section-intro">Beyond the trade portal, the parts of Plus that matter for the consumer site and for the business as a whole.</p>
+
+  <div class="cards">
+    <div class="card">
+      <h3><span class="num">01</span>The consumer site becomes the source of trade leads</h3>
+      <p class="pain">Today: a caterer or butcher who buys as a consumer looks like any other customer.</p>
+      <p>With both in one store, a repeat buyer using a business email address can be flagged automatically after a set number of orders and invited to apply for a trade account, with the application approved by your team. Searches for bulk, catering and whole-carcass Wagyu land on trade pages that share the main site's ranking.</p>
+      <p class="tag"><strong>Only possible</strong> when consumer and trade customers sit in one store.</p>
+    </div>
+    <div class="card">
+      <h3><span class="num">02</span>Trade buyers see the rest of the range</h3>
+      <p class="pain">Today: an account orders the cut it always orders, and nothing prompts anything else.</p>
+      <p>A logged-in trade buyer can browse everything their catalogue allows, at their prices. The restaurant that came for ribeye sees burgers, bacon and slow-cook joints in the same visit and adds them to the same order.</p>
+      <p class="tag"><strong>Larger orders</strong> from accounts you already have.</p>
+    </div>
+    <div class="card">
+      <h3><span class="num">03</span>Delivery date chosen inside the checkout</h3>
+      <p class="pain">Today: fresh, cut-to-order delivery needs a date picker and blocked dates, added around the checkout.</p>
+      <p>Only Plus allows additions inside the delivery and payment steps of the checkout. The delivery date picker, blocked dates and delivery messages can sit where the customer chooses delivery, for consumers and trade alike, rather than on the basket page.</p>
+      <p class="tag"><strong>Plus only:</strong> checkout customisation on the delivery and payment steps.</p>
+    </div>
+    <div class="card">
+      <h3><span class="num">04</span>Lower card rate on every consumer order</h3>
+      <p class="pain">Today: the Grow plan card rate is 1.7% + 25p.</p>
+      <p>Plus is 1.3% + 25p on UK cards. On £400,000 of consumer card sales that is about £1,600 a year, and it grows as the consumer site grows. A small offset against the subscription, stated here so the comparison is complete.</p>
+      <p class="tag"><strong>Automatic</strong> on upgrade.</p>
+    </div>
+    <div class="card">
+      <h3><span class="num">05</span>Christmas and seasonal launches on a timer</h3>
+      <p class="pain">Today: pre-order ranges, price changes and banners are switched on by hand.</p>
+      <p>Launchpad schedules a whole campaign in advance: products published, prices changed, theme updated and everything reverted at a set time. Christmas pre-orders can open and close on schedule for consumers and trade without anyone at a keyboard.</p>
+      <p class="tag"><strong>Plus only.</strong></p>
+    </div>
+    <div class="card">
+      <h3><span class="num">06</span>Everyone who needs access has it</h3>
+      <p class="pain">Today: the Grow plan allows five staff accounts.</p>
+      <p>Plus has unlimited staff accounts with permissions per person. Ecommerce, the trade team, customer service, the warehouse and finance each get their own login and see only what they need.</p>
+      <p class="tag"><strong>Included.</strong></p>
+    </div>
+    <div class="card">
+      <h3><span class="num">07</span>Room for Phoenix and for what comes next</h3>
+      <p class="pain">Today: one integration carries stock for a product that is cut to order from a limited supply.</p>
+      <p>Plus has higher limits on how often systems like Phoenix can read and update Shopify, which matters once consumer and trade orders are both moving stock. The nine additional stores in the agreement also leave room for a European or export storefront later without a new contract, and priority support is available around the clock.</p>
+      <p class="tag"><strong>Included</strong> in the Plus agreement.</p>
+    </div>
+  </div>
+
+  <h3>Sources</h3>
+  <ul class="sources">
+    <li>Shopify Plus and plan pricing, card rates and staff limits: <a href="https://www.shopify.com/uk/pricing">shopify.com/uk/pricing</a>, December 2026</li>
+    <li>Shopify B2B features by plan (catalogue limits, per-company catalogues): <a href="https://help.shopify.com/en/manual/b2b/getting-started/plan-features">help.shopify.com, B2B features by plan</a></li>
+    <li>One store or two (blended and dedicated B2B stores): <a href="https://help.shopify.com/en/manual/b2b/getting-started/store-type">help.shopify.com, choosing a store type</a></li>
+    <li>Checkout customisation on the delivery and payment steps: <a href="https://shopify.dev/docs/api/checkout-ui-extensions/latest">shopify.dev, checkout UI extensions</a></li>
+  </ul>
+
+  <footer>
+    <div><strong>Alex Stewart</strong> · Senior Account Executive, Shopify · alex.stewart@shopify.com · +44 (0)7825 953 504</div>
+    <div>Prepared with Beatrice Porcescu, Solutions Engineer</div>
+  </footer>
+</div>
+
+<button class="print-btn" onclick="window.print()">Download as PDF</button>
+
+<script>
+(function(){
+  const $ = id => document.getElementById(id);
+  const gbp = n => "£" + Math.round(Math.abs(n)).toLocaleString("en-GB");
+  const ids = ["ex","nw","sp","gm","or","mi","hr","dc"];
+  function calc(){
+    const ex = +$("i_ex").value, nw = +$("i_nw").value, sp = +$("i_sp").value, gm = +$("i_gm").value/100;
+    const or = +$("i_or").value, mi = +$("i_mi").value, hr = +$("i_hr").value, dc = +$("i_dc").value;
+    $("o_ex").textContent = ex; $("o_nw").textContent = nw; $("o_sp").textContent = gbp(sp); $("o_gm").textContent = Math.round(gm*100) + "%";
+    $("o_or").textContent = or; $("o_mi").textContent = mi; $("o_hr").textContent = gbp(hr); $("o_dc").textContent = gbp(dc);
+    const trade = (ex + nw) * sp * 12;
+    const gp = nw * sp * 12 * gm;
+    const hours = (ex + nw) * or * 12 * mi / 60;
+    const admin = hours * hr;
+    const plus = Math.max(1800, (0.0035 * dc + 0.0018 * trade) / 12) * 12;
+    const net = gp + admin - plus;
+    const perNew = sp * 12 * gm + or * 12 * mi / 60 * hr;
+    const exAdmin = ex * or * 12 * mi / 60 * hr;
+    const cover = perNew > 0 ? Math.ceil(Math.max(0, plus - exAdmin) / perNew) : null;
+    $("r_trade").textContent = gbp(trade);
+    $("r_gp").textContent = "+" + gbp(gp);
+    $("r_hours").textContent = Math.round(hours).toLocaleString("en-GB");
+    $("r_admin").textContent = "+" + gbp(admin);
+    $("r_plus").textContent = "−" + gbp(plus);
+    $("r_net").textContent = (net >= 0 ? "+" : "−") + gbp(net);
+    const total = trade + dc;
+    $("r_nets").textContent = "Plus fee is " + (total > 0 ? (plus / total * 100).toFixed(2) : "0") + "% of sales through Shopify on these inputs";
+    $("r_cover").textContent = cover === null ? "n/a" : cover;
+  }
+  ids.forEach(k => $("i_" + k).addEventListener("input", calc));
+  calc();
+})();
+</script>
+</body>
+</html>
